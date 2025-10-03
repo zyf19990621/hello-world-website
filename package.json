@@ -1,0 +1,16 @@
+{
+  "name": "hello-world-website",
+  "version": "1.0.0",
+  "description": "A beautiful Hello World website with modern design",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve -s . -l 3000",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": ["hello-world", "website", "static"],
+  "author": "Manus AI",
+  "license": "MIT",
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
